@@ -4,8 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       ffmpeg_version: 7.2
-        description: 'The FFmpeg version to upgrade to (e.g., 7.2)'
-        required: true
+      required: true
 
 jobs:
   upgrade-and-build:
